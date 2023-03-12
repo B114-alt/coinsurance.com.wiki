@@ -1,0 +1,1 @@
+Coinsurance is one of  USA leading specialist consulting firms, focused on analytics-enabled planning solutions for Financial Performance Management, Business Intelligence, Financial Reporting, Data Visualisation, Predictive Analytics and Information Management solutions for both public and private sector organisations.
